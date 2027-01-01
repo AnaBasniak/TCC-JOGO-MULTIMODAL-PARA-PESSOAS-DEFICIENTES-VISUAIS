@@ -6,18 +6,18 @@ label menu_perguntas
 - O que você está sentindo? | [if {dialogos.perguntou_sintomas} == false] [else="disable"]
 	set {dialogos.perguntou_sintomas} = true
 	set {dialogos.ja_perguntou_algo} = true
-	Chris (doente): dor
+	Chris (triste): meu braço queima
 	jump menu_perguntas
 - Quando isso começou? | [if {dialogos.perguntou_inicio} == false] [else="disable"]
 	set {dialogos.perguntou_inicio} = true
 	set {dialogos.ja_perguntou_algo} = true
-	Chris (doente): ontem
+	Chris (neutro): ontem, quando tava trabalhando
 	jump menu_perguntas
 - vou examinar voce! | [if {dialogos.examinou} == false] [else="disable"]
 	set {dialogos.examinou} = true
 	set {dialogos.ja_perguntou_algo} = true
-	Chris (doente): ok
-	sendo examinado...
+	Chris (bravo): ok, so...toma cuidado
+	sendo examinado...o braço parece ter sido queimado
 	jump menu_perguntas
 - Vou verificar meu grimorio | [if {dialogos.ja_perguntou_algo} == true] [else="hide"]
 	grimorio é aberto/outra janela

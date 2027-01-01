@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DialogicStyle" format=3 uid="uid://bd0yrbv8sk5du"]
+
+[ext_resource type="PackedScene" path="res://addons/CustomEstilo2/custom_estilo_2.tscn" id="1_kbcbk"]
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="2_35tyq"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="11_klma8"]
+
+[sub_resource type="Resource" id="Resource_jqerx"]
+script = ExtResource("2_35tyq")
+scene = ExtResource("1_kbcbk")
+overrides = {
+"global_font_size": "50.0"
+}
+
+[resource]
+script = ExtResource("11_klma8")
+name = "estilo2"
+layer_info = {
+"": SubResource("Resource_jqerx")
+}
+metadata/_latest_layer = ""

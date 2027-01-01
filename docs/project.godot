@@ -30,10 +30,14 @@ directories/dtl_directory={
 "timeline": "res://timeline.dtl",
 "timeline_1": "res://timeline_1.dtl"
 }
-layout/style_directory={}
+layout/style_directory={
+"": "res://estilos.tres",
+"estilo2": "res://estilo2.tres",
+"estilos": "res://estilos.tres"
+}
 glossary/default_case_sensitive=true
-layout/style_list=[]
-layout/default_style="Default"
+layout/style_list=["res://estilos.tres", "res://estilo2.tres"]
+layout/default_style="res://estilos.tres"
 variables={
 "$TIMELINE": {
 "visited": 0
@@ -71,7 +75,7 @@ variables={
 
 [display]
 
-window/stretch/mode="canvas_items"
+window/stretch/mode="viewport"
 window/stretch/aspect="expand"
 
 [editor_plugins]
