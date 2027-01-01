@@ -1,0 +1,22 @@
+[background arg="#000000ff" fade="0.0"]
+[text_input text="Qual o seu nome?" var="Player.nome"]
+[signal arg="formatar_nome"]
+Qual o seu gênero?
+- Homem
+	set {Player.genero} = "Homem"
+	set {Player.pronome} = "o"
+- Mulher
+	set {Player.genero} = "Mulher"
+	set {Player.pronome} = "a"
+- Não Binario
+	set {Player.genero} = "Não Binario"
+	set {Player.pronome} = "e"
+Qual sua Sexualidade?
+- Hetero
+	set {Player.sexualidade} = "Hetero"
+- Homo
+	set {Player.sexualidade} = "Homo"
+- Bi/Pan
+	set {Player.sexualidade} = "Bi/Pan"
+Seu nome é\:  {Player.nome} e você trabalha como apotecari{Player.pronome}, em uma pequena vila, você veio para cá a pouco tempo, mas a sua profissão já se espalhou, boa sorte.
+jump timeline_1/

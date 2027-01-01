@@ -1,0 +1,23 @@
+[background arg="res://imagensjogo/backloja.jpg" fade="0.0"]
+join Chris (doente) center
+Chris entra com o machado preso às costas. Um ganido escapa entre os dentes enquanto seguro um dos braços; ele o disfarça limpando a garganta.
+Chris (doente): “Apoteri{Player.pronome}, {Player.nome} pode me entregar um remedio, tenho que voltar logo ao trabalho"
+label menu_perguntas
+- O que você está sentindo? | [if {dialogos.perguntou_sintomas} == false] [else="disable"]
+	set {dialogos.perguntou_sintomas} = true
+	set {dialogos.ja_perguntou_algo} = true
+	Chris (doente): dor
+	jump menu_perguntas
+- Quando isso começou? | [if {dialogos.perguntou_inicio} == false] [else="disable"]
+	set {dialogos.perguntou_inicio} = true
+	set {dialogos.ja_perguntou_algo} = true
+	Chris (doente): ontem
+	jump menu_perguntas
+- vou examinar voce! | [if {dialogos.examinou} == false] [else="disable"]
+	set {dialogos.examinou} = true
+	set {dialogos.ja_perguntou_algo} = true
+	Chris (doente): ok
+	sendo examinado...
+	jump menu_perguntas
+- Vou verificar meu grimorio | [if {dialogos.ja_perguntou_algo} == true] [else="hide"]
+	grimorio é aberto/outra janela

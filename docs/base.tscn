@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://1qnpkgqhoih8"]
+
+[ext_resource type="Script" uid="uid://b8uma8u4uyfnp" path="res://base.gd" id="1_rpg24"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7l0ug"]
+size = Vector2(486, 461.5)
+
+[node name="Node2D" type="Node2D" unique_id=17136752]
+script = ExtResource("1_rpg24")
+
+[node name="BotaoFalar" type="Button" parent="." unique_id=2054910488]
+visible = false
+offset_left = 23.0
+offset_top = 12.0
+offset_right = 246.0
+offset_bottom = 109.0
+text = "Falar"
+
+[node name="BotaoOuvir" type="Button" parent="." unique_id=1736314565]
+visible = false
+offset_left = 20.0
+offset_top = 122.0
+offset_right = 247.0
+offset_bottom = 205.0
+text = "Ouvir"
+
+[node name="Resultado" type="Label" parent="." unique_id=2012568839]
+visible = false
+offset_left = 859.0
+offset_top = 11.0
+offset_right = 1175.0
+offset_bottom = 106.0
+text = "Aguardando..."
+
+[node name="Chris" type="StaticBody2D" parent="." unique_id=335419515]
+input_pickable = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chris" unique_id=415020461]
+position = Vector2(615, 228.25)
+shape = SubResource("RectangleShape2D_7l0ug")
+debug_color = Color(0.96088475, 1.1551381e-06, 0.5162377, 0.41960785)
+
+[connection signal="input_event" from="Chris" to="." method="_on_static_body_2d_input_event"]

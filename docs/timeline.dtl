@@ -1,0 +1,11 @@
+[background arg="res://imagensjogo/backloja.jpg" fade="0.0"]
+join character center [animation="Bounce In" mirrored="true"]
+character: Bom dia S/n, como vai as vendas?
+- oi. o que voce quer? | [else="hide"]
+	set {npc.afinidade} = -5.0
+	character: ....Preciso que veja isso, machuquei meu braço
+	afinidade agora\: {npc.afinidade}
+- Bom dia NPC teste, tudo indo muito bem. | [else="hide"]
+	set {npc.afinidade} = 5.0
+	character: Otimo, eu queria sua ajuda...sabe acabei me machucado no braço, consegue resolver?
+	afinidade agora\: {npc.afinidade}
